@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Montplaisir – Bistrot de quartier</title>
+  <!-- Import Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Link to our stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="logo">Café Montplaisir</a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#special">Spécialités</a>
+        <a href="#about">À propos</a>
+        <a href="#gallery">Galerie</a>
+        <a href="#hours">Horaires</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu">
+        <span class="burger"></span>
+        <span class="burger"></span>
+        <span class="burger"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero section -->
+  <section id="hero" class="section hero-section" style="background-image: url('images/hero.jpg');">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <!-- Modernised headline with highlighted accent -->
+      <h1>Le bistrot qui <span class="highlight">vous régale</span></h1>
+      <p>Des plats de saison et des boissons maison servis avec le sourire.</p>
+      <a href="#menu" class="btn">Voir le menu</a>
+    </div>
+  </section>
+
+  <!-- Menu section -->
+  <section id="menu" class="section menu-section">
+    <div class="container">
+      <h2>Notre menu</h2>
+      <div class="menu-category">
+        <h3>Entrées</h3>
+        <ul class="menu-list">
+          <li><span>Œuf parfait, crème de champignons, herbes fraîches</span><span class="price">7,50 €</span></li>
+          <li><span>Velouté de butternut, graines torréfiées</span><span class="price">6,90 €</span></li>
+          <li><span>Salade de chèvre chaud, miel & noix</span><span class="price">8,50 €</span></li>
+        </ul>
+      </div>
+      <div class="menu-category">
+        <h3>Plats</h3>
+        <ul class="menu-list">
+          <li><span>Suprême de volaille rôti, jus court, purée maison</span><span class="price">14,90 €</span></li>
+          <li><span>Pavé de saumon snacké, citron confit, quinoa</span><span class="price">16,50 €</span></li>
+          <li><span>Tagliatelles fraîches, crème de parmesan, roquette</span><span class="price">13,90 €</span></li>
+        </ul>
+      </div>
+      <div class="menu-category">
+        <h3>Desserts</h3>
+        <ul class="menu-list">
+          <li><span>Tarte amande‑poire, chantilly légère</span><span class="price">6,50 €</span></li>
+          <li><span>Mousse chocolat 70 %, éclats de cacao</span><span class="price">6,90 €</span></li>
+          <li><span>Crème brûlée vanille, sucre muscovado</span><span class="price">6,50 €</span></li>
+          <li><span>Café gourmand (3 mini‑desserts)</span><span class="price">7,50 €</span></li>
+        </ul>
+      </div>
+      <div class="menu-cta">
+        <a href="#contact" class="btn secondary">Réserver une table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About section -->
+  <section id="about" class="section about-section">
+    <div class="container about-container">
+      <div class="about-text">
+        <h2>À propos de nous</h2>
+        <p>
+          Niché au cœur du quartier, le Café Montplaisir est un bistrot familial où la
+          passion de la cuisine de saison se mêle à l’amour des produits locaux.
+          Notre équipe vous accueille comme à la maison dans un décor chaleureux où le
+          bois et les matières naturelles se rencontrent. Chaque jour, notre chef
+          revisite des classiques gourmands avec créativité et propose un menu qui
+          évolue au rythme des saisons. Le matin, profitez d’un café torréfié avec
+          soin et d’une pâtisserie maison ; le midi, savourez des plats généreux et
+          équilibrés ; le soir, laissez‑vous tenter par nos desserts et boissons
+          maison. Nous mettons un point d’honneur à sélectionner des producteurs
+          régionaux et à vous offrir une expérience authentique, conviviale et
+          responsable.
+        </p>
+      </div>
+      <!-- Decorative image to illustrate the ambience -->
+      <div class="about-img">
+        <img src="images/swirl.png" alt="Illustration café artistique" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Specialities section (offre du jour) -->
+  <section id="special" class="section special-section">
+    <div class="overlay"></div>
+    <div class="container special-container">
+      <h2>Nos spécialités</h2>
+      <div class="special-grid">
+        <div class="special-card">
+          <h3>Plat du jour</h3>
+          <p>Un mets généreux préparé selon l’inspiration du chef, toujours frais et de saison.</p>
+          <a href="#menu" class="btn secondary">Découvrir</a>
+        </div>
+        <div class="special-card">
+          <h3>Dessert maison</h3>
+          <p>Une douceur sucrée soigneusement confectionnée, idéale pour terminer sur une note gourmande.</p>
+          <a href="#menu" class="btn secondary">Goûter</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery section -->
+  <section id="gallery" class="section gallery-section">
+    <div class="container">
+      <h2>Galerie</h2>
+      <div class="gallery-grid">
+        <img src="images/hero.jpg" alt="Intérieur chaleureux du café" />
+        <img src="images/gallery1.png" alt="Ambiance café abstraite" />
+        <img src="images/gallery2.png" alt="Dessert abstrait" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Hours and reservations section -->
+  <section id="hours" class="section hours-section">
+    <div class="container">
+      <h2>Horaires</h2>
+      <table class="hours-table">
+        <thead>
+          <tr><th>Jour</th><th>Ouverture</th><th>Fermeture</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Lundi</td><td>08:00</td><td>22:00</td></tr>
+          <tr><td>Mardi</td><td>08:00</td><td>22:00</td></tr>
+          <tr><td>Mercredi</td><td>08:00</td><td>22:00</td></tr>
+          <tr><td>Jeudi</td><td>08:00</td><td>22:00</td></tr>
+          <tr><td>Vendredi</td><td>08:00</td><td>23:00</td></tr>
+          <tr><td>Samedi</td><td>09:00</td><td>23:00</td></tr>
+          <tr><td>Dimanche</td><td>09:00</td><td>17:00</td></tr>
+        </tbody>
+      </table>
+      <p class="closure-note">Fermetures exceptionnelles communiquées sur nos réseaux sociaux.</p>
+      <div class="hours-cta">
+        <a href="#contact" class="btn secondary">Réserver maintenant</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact section -->
+  <section id="contact" class="section contact-section">
+    <div class="container contact-container">
+      <h2>Contact</h2>
+      <div class="contact-info">
+        <p><strong>Adresse&nbsp;:</strong> 12 rue du Bonheur, 69000 Lyon</p>
+        <p><strong>Téléphone&nbsp;:</strong> <a href="tel:+33412345678">04 12 34 56 78</a></p>
+        <p><strong>E‑mail&nbsp;:</strong> <a href="mailto:bonjour@cafemontplaisir.fr">bonjour@cafemontplaisir.fr</a></p>
+      </div>
+      <form class="contact-form" action="#" method="post" onsubmit="return false;">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" required>
+        <label for="email">E‑mail</label>
+        <input type="email" id="email" name="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button type="submit" class="btn">Envoyer</button>
+      </form>
+      <!-- Embedded map (optional) -->
+      <div class="map-container">
+        <iframe
+          title="Plan du Café Montplaisir"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=4.8255,45.7481,4.8355,45.7531&layer=mapnik"
+          style="border:0"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; 2025 Café Montplaisir. Tous droits réservés.</p>
+      <div class="footer-links">
+        <a href="#hero">Accueil</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
